@@ -41,7 +41,7 @@
  
 ![](https://pp.userapi.com/c845221/v845221720/26beb/9fTmLS_wRWY.jpg)
 
-![](https://pp.userapi.com/c845221/v845221720/26be3/NKykIhUiAC0.jpg)
+![](https://pp.userapi.com/c830608/v830608435/d8c29/r4SDRIAo_gA.jpg)
 
 **6.	Правила игры:**
 
