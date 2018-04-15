@@ -39,7 +39,7 @@
 
 **5.	Пример интерфейса**
  
-![](https://pp.userapi.com/c845221/v845221720/26beb/9fTmLS_wRWY.jpg)
+![](https://pp.userapi.com/c830608/v830608435/d8c30/kPlpJPGvKHk.jpg)
 
 ![](https://pp.userapi.com/c830608/v830608435/d8c29/r4SDRIAo_gA.jpg)
 
